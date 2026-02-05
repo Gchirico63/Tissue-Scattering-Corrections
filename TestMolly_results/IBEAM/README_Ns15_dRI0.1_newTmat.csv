@@ -1,0 +1,16 @@
+Parameter,Value,Units
+Zin,7965,mm
+Zfin,7996,mm
+Nlayer,31,#
+Nmodes,1024,#
+#Iters,5,#
+Nscatterers,15,#
+dRI,0.1,ref.ind.
+Npixels,64,#
+focal,8000,mm
+lambda,0.8,um
+part.rad.,1,um
+xystep,0.35,um
+FOV,22.4,um
+sampletype,Gauss,#
+dz,1,um
